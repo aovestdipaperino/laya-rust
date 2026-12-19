@@ -14,9 +14,9 @@ categories = ["science"]
 exclude = ["models/*", "examples/_*_tmp.rs"]
 
 [dependencies]
-candle-core = "0.9"
-candle-nn = "0.9"
-tokenizers = "0.21"
+candle-core = "0.11.1"
+candle-nn = "0.11.1"
+tokenizers = "0.23.2"
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["preserve_order"] }
 anyhow = "1"
